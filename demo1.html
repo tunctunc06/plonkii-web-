@@ -3,49 +3,153 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Apex Roofing & Restoration | Trusted Local Roofers</title>
+    <title>Apex Roofing & Restoration | Licensed Local Roofers</title>
     <style>
-        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
-        body { color: #1e293b; line-height: 1.6; }
-        .top-bar { background: #0f172a; color: #fff; text-align: center; padding: 8px; font-size: 0.9rem; font-weight: 600; }
-        header { display: flex; justify-content: space-between; align-items: center; padding: 20px 8%; background: #fff; box-shadow: 0 2px 10px rgba(0,0,0,0.05); }
-        .logo { font-size: 1.6rem; font-weight: 800; color: #0f172a; }
-        .logo span { color: #ea580c; }
-        .cta-btn { background: #ea580c; color: #fff; padding: 12px 24px; border-radius: 6px; text-decoration: none; font-weight: 700; display: inline-block; }
-        .hero { background: linear-gradient(rgba(15, 23, 42, 0.85), rgba(15, 23, 42, 0.85)), url('https://unsplash.com') center/cover; color: #fff; padding: 100px 8%; text-align: center; }
-        .hero h1 { font-size: 2.8rem; margin-bottom: 15px; }
-        .hero p { font-size: 1.2rem; max-width: 650px; margin: 0 auto 30px; color: #cbd5e1; }
-        .services { padding: 70px 8%; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 25px; background: #f8fafc; }
-        .box { background: #fff; padding: 30px; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.04); border-top: 4px solid #ea580c; }
-        .box h3 { margin-bottom: 10px; color: #0f172a; }
-        footer { background: #0f172a; color: #94a3b8; text-align: center; padding: 30px; font-size: 0.9rem; }
+        :root { --primary: #ea580c; --primary-dark: #c2410c; --dark: #0f172a; --light: #f8fafc; --gray: #475569; }
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+        body { color: var(--dark); line-height: 1.6; background: #fff; }
+        .top-bar { background: var(--dark); color: #fff; text-align: center; padding: 10px 15px; font-size: 0.85rem; font-weight: 600; letter-spacing: 0.3px; }
+        .top-bar span { color: #fb923c; }
+        header { display: flex; justify-content: space-between; align-items: center; padding: 18px 6%; background: #fff; position: sticky; top: 0; z-index: 100; box-shadow: 0 4px 20px rgba(0,0,0,0.06); }
+        .logo { font-size: 1.6rem; font-weight: 900; color: var(--dark); letter-spacing: -0.5px; }
+        .logo span { color: var(--primary); }
+        .nav-right { display: flex; align-items: center; gap: 20px; }
+        .badge-google { font-size: 0.85rem; font-weight: 700; color: var(--dark); background: #fef3c7; padding: 6px 12px; border-radius: 20px; }
+        .btn { background: var(--primary); color: #fff; padding: 12px 24px; border-radius: 8px; text-decoration: none; font-weight: 700; display: inline-block; transition: 0.2s; border: none; cursor: pointer; font-size: 1rem; }
+        .btn:hover { background: var(--primary-dark); transform: translateY(-1px); }
+        
+        .hero { background: linear-gradient(90deg, rgba(15,23,42,0.92) 0%, rgba(15,23,42,0.75) 100%), url('https://unsplash.com') center/cover; color: #fff; padding: 90px 6%; display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 40px; align-items: center; }
+        .hero-tag { display: inline-block; background: rgba(234,88,12,0.2); border: 1px solid var(--primary); color: #fdba74; padding: 5px 14px; border-radius: 20px; font-size: 0.85rem; font-weight: 700; margin-bottom: 18px; }
+        .hero h1 { font-size: 3rem; line-height: 1.15; margin-bottom: 20px; font-weight: 800; }
+        .hero p { font-size: 1.15rem; color: #cbd5e1; margin-bottom: 28px; }
+        .trust-list { display: flex; gap: 20px; flex-wrap: wrap; font-size: 0.9rem; color: #e2e8f0; font-weight: 600; }
+        
+        .quote-card { background: #fff; color: var(--dark); padding: 32px; border-radius: 14px; box-shadow: 0 20px 40px rgba(0,0,0,0.3); }
+        .quote-card h3 { font-size: 1.4rem; margin-bottom: 6px; }
+        .quote-card p { font-size: 0.9rem; color: var(--gray); margin-bottom: 20px; }
+        .quote-card input, .quote-card select { width: 100%; padding: 12px 14px; margin-bottom: 14px; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 0.95rem; }
+        .quote-card button { width: 100%; }
+
+        .section { padding: 80px 6%; }
+        .section-header { text-align: center; max-width: 650px; margin: 0 auto 50px; }
+        .section-header h2 { font-size: 2.2rem; margin-bottom: 12px; }
+        .section-header p { color: var(--gray); font-size: 1.05rem; }
+
+        .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        .service-card { border-radius: 14px; overflow: hidden; box-shadow: 0 10px 25px rgba(0,0,0,0.06); border: 1px solid #e2e8f0; background: #fff; transition: 0.2s; }
+        .service-card:hover { transform: translateY(-5px); }
+        .service-card img { width: 100%; height: 210px; object-fit: cover; }
+        .service-body { padding: 25px; }
+        .service-body h3 { font-size: 1.3rem; margin-bottom: 10px; }
+        .service-body p { color: var(--gray); font-size: 0.95rem; }
+
+        .reviews { background: var(--light); }
+        .review-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; }
+        .review-card { background: #fff; padding: 28px; border-radius: 12px; border: 1px solid #e2e8f0; }
+        .stars { color: #f59e0b; font-size: 1.1rem; margin-bottom: 10px; }
+        .review-card p { font-style: italic; color: #334155; margin-bottom: 15px; font-size: 0.95rem; }
+        .reviewer { font-weight: 700; font-size: 0.9rem; color: var(--dark); }
+
+        footer { background: var(--dark); color: #94a3b8; text-align: center; padding: 40px 6%; font-size: 0.9rem; }
+        footer a { color: #38bdf8; text-decoration: none; }
+        @media (max-width: 850px) { .hero { grid-template-columns: 1fr; padding: 60px 6%; } .hero h1 { font-size: 2.2rem; } .badge-google { display: none; } }
     </style>
 </head>
 <body>
-    <div class="top-bar">24/7 Emergency Storm Damage Repair • Licensed & Insured • Free Inspections</div>
+    <div class="top-bar"><span>24/7 EMERGENCY STORM RESPONSE</span> • Licensed, Bonded & Insured • 25-Year Warranty</div>
     <header>
         <div class="logo">APEX<span>ROOFING</span></div>
-        <a href="tel:5550192834" class="cta-btn">Call (555) 019-2834</a>
+        <div class="nav-right">
+            <span class="badge-google">★ 4.9/5 Google Rated (180+ Reviews)</span>
+            <a href="tel:5550192834" class="btn">Call (555) 019-2834</a>
+        </div>
     </header>
+
     <section class="hero">
-        <h1>Protecting Your Home With Built-to-Last Roofing</h1>
-        <p>Fast, reliable roof replacements and storm repairs with a 25-year workmanship warranty. Get your free same-day estimate.</p>
-        <a href="#estimate" class="cta-btn">Get a Free Roof Inspection</a>
+        <div>
+            <div class="hero-tag">Top-Rated Local Roofing Contractors</div>
+            <h1>Protecting Your Home With Built-to-Last Roofing</h1>
+            <p>Fast, clean, and reliable roof replacements and storm damage repairs. Get a free drone inspection and upfront written estimate today.</p>
+            <div class="trust-list">
+                <span>✓ Free Same-Day Inspections</span>
+                <span>✓ Insurance Claim Specialists</span>
+                <span>✓ 0% Financing Available</span>
+            </div>
+        </div>
+        <div class="quote-card">
+            <h3>Get Your Free Estimate</h3>
+            <p>Fill out the form below and a specialist will call you within 15 minutes.</p>
+            <form onsubmit="event.preventDefault(); alert('Demo Form: In your live site, this lead goes straight to your email & phone!');">
+                <input type="text" placeholder="Your Full Name" required>
+                <input type="tel" placeholder="Phone Number" required>
+                <select>
+                    <option>Full Roof Replacement</option>
+                    <option>Storm / Hail Damage Repair</option>
+                    <option>Emergency Roof Leak</option>
+                    <option>Gutter Installation</option>
+                </select>
+                <button type="submit" class="btn">Request Free Inspection</button>
+            </form>
+        </div>
     </section>
-    <section class="services">
-        <div class="box">
-            <h3>Roof Replacement</h3>
-            <p>Full tear-offs and architectural shingle installations completed in 1-2 days with spotless cleanup.</p>
+
+    <section class="section">
+        <div class="section-header">
+            <h2>Our Roofing & Exterior Services</h2>
+            <p>We use industry-leading architectural shingles and metal roofing systems backed by certified installation.</p>
         </div>
-        <div class="box">
-            <h3>Emergency Leak Repair</h3>
-            <p>Rapid response tarping and permanent repairs to stop water damage before it ruins your home.</p>
-        </div>
-        <div class="box">
-            <h3>Insurance Claim Help</h3>
-            <p>We work directly with your insurance adjuster to ensure storm and hail damage is fully covered.</p>
+        <div class="services-grid">
+            <div class="service-card">
+                <img src="https://unsplash.com" alt="Roof Replacement">
+                <div class="service-body">
+                    <h3>Full Roof Replacement</h3>
+                    <p>Complete tear-off and installation finished in 1–2 days with magnetic nail sweep and spotless yard cleanup.</p>
+                </div>
+            </div>
+            <div class="service-card">
+                <img src="https://unsplash.com" alt="Storm Damage Repair">
+                <div class="service-body">
+                    <h3>Storm & Hail Restoration</h3>
+                    <p>Emergency tarping and direct insurance adjuster assistance to get your storm-damaged roof fully approved.</p>
+                </div>
+            </div>
+            <div class="service-card">
+                <img src="https://unsplash.com" alt="Gutters & Siding">
+                <div class="service-body">
+                    <h3>Seamless Gutters & Siding</h3>
+                    <p>Custom-fit seamless aluminum gutters and gutter guards designed to protect your foundation from water.</p>
+                </div>
+            </div>
         </div>
     </section>
-    <footer>&copy; 2026 Apex Roofing & Restoration. Demo Concept Built by Plonkii Studio.</footer>
+
+    <section class="section reviews">
+        <div class="section-header">
+            <h2>What Local Homeowners Say</h2>
+            <p>Trusted by hundreds of families across the metro area.</p>
+        </div>
+        <div class="review-grid">
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>"Apex replaced our entire roof in one day after a major hailstorm. They handled everything with our insurance company and left the yard cleaner than they found it."</p>
+                <div class="reviewer">— Michael R., Homeowner</div>
+            </div>
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>"Honest pricing and zero high-pressure sales tactics. They showed us drone photos of the exact leak and fixed it the very same afternoon."</p>
+                <div class="reviewer">— Sarah & David T.</div>
+            </div>
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>"Best contractor experience we have ever had. Great communication from start to finish and our new architectural roof looks amazing."</p>
+                <div class="reviewer">— Robert K.</div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        &copy; 2026 Apex Roofing & Restoration. Concept Demo Built by <a href="https://plonkii.com">Plonkii Studio</a>.
+    </footer>
 </body>
 </html>
+

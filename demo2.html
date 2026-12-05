@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProFlow Plumbing & Drain | 24/7 Local Emergency Plumbers</title>
+    <style>
+        :root { --primary: #0284c7; --primary-dark: #0369a1; --dark: #0f172a; --light: #f1f5f9; --gray: #475569; }
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+        body { color: var(--dark); line-height: 1.6; background: #fff; }
+        .top-bar { background: var(--primary); color: #fff; text-align: center; padding: 10px 15px; font-size: 0.85rem; font-weight: 700; }
+        header { display: flex; justify-content: space-between; align-items: center; padding: 18px 6%; background: #fff; position: sticky; top: 0; z-index: 100; box-shadow: 0 4px 20px rgba(0,0,0,0.06); }
+        .logo { font-size: 1.6rem; font-weight: 900; color: var(--dark); }
+        .logo span { color: var(--primary); }
+        .nav-right { display: flex; align-items: center; gap: 18px; }
+        .badge { background: #e0f2fe; color: #0369a1; padding: 6px 12px; border-radius: 20px; font-size: 0.85rem; font-weight: 700; }
+        .btn { background: var(--primary); color: #fff; padding: 12px 24px; border-radius: 8px; text-decoration: none; font-weight: 700; display: inline-block; transition: 0.2s; border: none; cursor: pointer; font-size: 1rem; }
+        .btn:hover { background: var(--primary-dark); }
+
+        .hero { background: linear-gradient(90deg, rgba(15,23,42,0.93) 0%, rgba(15,23,42,0.78) 100%), url('https://unsplash.com') center/cover; color: #fff; padding: 90px 6%; display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 40px; align-items: center; }
+        .hero-tag { display: inline-block; background: rgba(2,132,199,0.25); border: 1px solid #38bdf8; color: #7dd3fc; padding: 5px 14px; border-radius: 20px; font-size: 0.85rem; font-weight: 700; margin-bottom: 18px; }
+        .hero h1 { font-size: 3rem; line-height: 1.15; margin-bottom: 20px; font-weight: 800; }
+        .hero p { font-size: 1.15rem; color: #cbd5e1; margin-bottom: 28px; }
+        .trust-list { display: flex; gap: 20px; flex-wrap: wrap; font-size: 0.9rem; color: #e2e8f0; font-weight: 600; }
+
+        .quote-card { background: #fff; color: var(--dark); padding: 32px; border-radius: 14px; box-shadow: 0 20px 40px rgba(0,0,0,0.3); }
+        .quote-card h3 { font-size: 1.4rem; margin-bottom: 6px; }
+        .quote-card p { font-size: 0.9rem; color: var(--gray); margin-bottom: 20px; }
+        .quote-card input, .quote-card select { width: 100%; padding: 12px 14px; margin-bottom: 14px; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 0.95rem; }
+        .quote-card button { width: 100%; }
+
+        .section { padding: 80px 6%; }
+        .section-header { text-align: center; max-width: 650px; margin: 0 auto 50px; }
+        .section-header h2 { font-size: 2.2rem; margin-bottom: 12px; }
+        .section-header p { color: var(--gray); font-size: 1.05rem; }
+
+        .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        .service-card { border-radius: 14px; overflow: hidden; box-shadow: 0 10px 25px rgba(0,0,0,0.06); border: 1px solid #e2e8f0; background: #fff; }
+        .service-card img { width: 100%; height: 210px; object-fit: cover; }
+        .service-body { padding: 25px; }
+        .service-body h3 { font-size: 1.3rem; margin-bottom: 10px; }
+        .service-body p { color: var(--gray); font-size: 0.95rem; }
+
+        .reviews { background: var(--light); }
+        .review-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; }
+        .review-card { background: #fff; padding: 28px; border-radius: 12px; border: 1px solid #e2e8f0; }
+        .stars { color: #f59e0b; font-size: 1.1rem; margin-bottom: 10px; }
+        .review-card p { font-style: italic; color: #334155; margin-bottom: 15px; font-size: 0.95rem; }
+        .reviewer { font-weight: 700; font-size: 0.9rem; color: var(--dark); }
+
+        footer { background: var(--dark); color: #94a3b8; text-align: center; padding: 40px 6%; font-size: 0.9rem; }
+        footer a { color: #38bdf8; text-decoration: none; }
+        @media (max-width: 850px) { .hero { grid-template-columns: 1fr; padding: 60px 6%; } .hero h1 { font-size: 2.2rem; } .badge { display: none; } }
+    </style>
+</head>
+<body>
+    <div class="top-bar">24/7 RAPID DISPATCH • Upfront Flat-Rate Pricing • $50 Off Any First Service</div>
+    <header>
+        <div class="logo">PRO<span>FLOW</span></div>
+        <div class="nav-right">
+            <span class="badge">★ 4.9★ Rated Local Plumbers</span>
+            <a href="tel:5550148821" class="btn">Call (555) 014-8821</a>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div>
+            <div class="hero-tag">Same-Day Local Plumbing Experts</div>
+            <h1>Fast, Clean Plumbing Repairs When You Need Them Most</h1>
+            <p>From burst pipes and clogged drains to tankless water heaters, our licensed plumbers arrive on time with fully stocked trucks.</p>
+            <div class="trust-list">
+                <span>✓ 60-Minute Emergency Response</span>
+                <span>✓ No Hidden Overtime Fees</span>
+                <span>✓ 100% Satisfaction Guarantee</span>
+            </div>
+        </div>
+        <div class="quote-card">
+            <h3>Book Same-Day Service</h3>
+            <p>Request priority dispatch or a free upfront estimate now.</p>
+            <form onsubmit="event.preventDefault(); alert('Demo Form: In your live site, this booking alert goes straight to your phone!');">
+                <input type="text" placeholder="Your Name" required>
+                <input type="tel" placeholder="Phone Number" required>
+                <select>
+                    <option>Emergency Pipe Leak</option>
+                    <option>Clogged Drain / Sewer</option>
+                    <option>Water Heater Repair / Install</option>
+                    <option>Toilet / Faucet Repair</option>
+                </select>
+                <button type="submit" class="btn">Schedule Plumber Now</button>
+            </form>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="section-header">
+            <h2>Complete Residential & Commercial Plumbing</h2>
+            <p>Equipped with modern camera inspection and hydro-jetting technology to solve any plumbing issue fast.</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card">
+                <img src="https://unsplash.com" alt="Emergency Leak Repair">
+                <div class="service-body">
+                    <h3>24/7 Emergency Leak Repair</h3>
+                    <p>Immediate response for burst pipes, slab leaks, and emergency shut-offs before water damages your home.</p>
+                </div>
+            </div>
+            <div class="service-card">
+                <img src="https://unsplash.com" alt="Water Heaters">
+                <div class="service-body">
+                    <h3>Tankless & Standard Water Heaters</h3>
+                    <p>Same-day repair and energy-efficient water heater replacements so you never run out of hot water.</p>
+                </div>
+            </div>
+            <div class="service-card">
+                <img src="https://unsplash.com" alt="Drain Cleaning">
+                <div class="service-body">
+                    <h3>Hydro-Jetting & Drain Cleaning</h3>
+                    <p>HD sewer camera inspections and high-pressure jetting to clear stubborn roots and blockages permanently.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section reviews">
+        <div class="section-header">
+            <h2>Trusted By Your Neighbors</h2>
+            <p>Real reviews from local homeowners we've helped.</p>
+        </div>
+        <div class="review-grid">
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>"Our water heater failed on a Sunday morning. ProFlow arrived in 45 minutes, gave us an exact price upfront, and had hot water running by noon."</p>
+                <div class="reviewer">— Jennifer M., Local Homeowner</div>
+            </div>
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>"Super clean and polite technicians. They wore shoe covers, explained the camera inspection clearly, and fixed our main drain without any mess."</p>
+                <div class="reviewer">— Carlos G.</div>
+            </div>
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>"Finally a plumber who shows up on time and doesn't try to upsell things you don't need. Highly recommend them!"</p>
+                <div class="reviewer">— Amanda W.</div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        &copy; 2026 ProFlow Plumbing & Drain. Concept Demo Built by <a href="https://plonkii.com">Plonkii Studio</a>.
+    </footer>
+</body>
+</html>

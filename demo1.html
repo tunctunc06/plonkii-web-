@@ -8,18 +8,18 @@
         :root { --primary: #ea580c; --primary-dark: #c2410c; --dark: #0f172a; --light: #f8fafc; --gray: #475569; }
         * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
         body { color: var(--dark); line-height: 1.6; background: #fff; }
-        .top-bar { background: var(--dark); color: #fff; text-align: center; padding: 10px 15px; font-size: 0.85rem; font-weight: 600; letter-spacing: 0.3px; }
+        .top-bar { background: var(--dark); color: #fff; text-align: center; padding: 10px 15px; font-size: 0.85rem; font-weight: 600; }
         .top-bar span { color: #fb923c; }
         header { display: flex; justify-content: space-between; align-items: center; padding: 18px 6%; background: #fff; position: sticky; top: 0; z-index: 100; box-shadow: 0 4px 20px rgba(0,0,0,0.06); }
-        .logo { font-size: 1.6rem; font-weight: 900; color: var(--dark); letter-spacing: -0.5px; }
+        .logo { font-size: 1.6rem; font-weight: 900; color: var(--dark); }
         .logo span { color: var(--primary); }
         .nav-right { display: flex; align-items: center; gap: 20px; }
         .badge-google { font-size: 0.85rem; font-weight: 700; color: var(--dark); background: #fef3c7; padding: 6px 12px; border-radius: 20px; }
         .btn { background: var(--primary); color: #fff; padding: 12px 24px; border-radius: 8px; text-decoration: none; font-weight: 700; display: inline-block; transition: 0.2s; border: none; cursor: pointer; font-size: 1rem; }
-        .btn:hover { background: var(--primary-dark); transform: translateY(-1px); }
+        .btn:hover { background: var(--primary-dark); }
         
-        .hero { background: linear-gradient(90deg, rgba(15,23,42,0.92) 0%, rgba(15,23,42,0.75) 100%), url('https://unsplash.com') center/cover; color: #fff; padding: 90px 6%; display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 40px; align-items: center; }
-        .hero-tag { display: inline-block; background: rgba(234,88,12,0.2); border: 1px solid var(--primary); color: #fdba74; padding: 5px 14px; border-radius: 20px; font-size: 0.85rem; font-weight: 700; margin-bottom: 18px; }
+        .hero { background: linear-gradient(90deg, rgba(15,23,42,0.90) 0%, rgba(15,23,42,0.72) 100%), url('https://pexels.com') center/cover; color: #fff; padding: 90px 6%; display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 40px; align-items: center; }
+        .hero-tag { display: inline-block; background: rgba(234,88,12,0.25); border: 1px solid var(--primary); color: #fdba74; padding: 5px 14px; border-radius: 20px; font-size: 0.85rem; font-weight: 700; margin-bottom: 18px; }
         .hero h1 { font-size: 3rem; line-height: 1.15; margin-bottom: 20px; font-weight: 800; }
         .hero p { font-size: 1.15rem; color: #cbd5e1; margin-bottom: 28px; }
         .trust-list { display: flex; gap: 20px; flex-wrap: wrap; font-size: 0.9rem; color: #e2e8f0; font-weight: 600; }
@@ -36,9 +36,8 @@
         .section-header p { color: var(--gray); font-size: 1.05rem; }
 
         .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
-        .service-card { border-radius: 14px; overflow: hidden; box-shadow: 0 10px 25px rgba(0,0,0,0.06); border: 1px solid #e2e8f0; background: #fff; transition: 0.2s; }
-        .service-card:hover { transform: translateY(-5px); }
-        .service-card img { width: 100%; height: 210px; object-fit: cover; }
+        .service-card { border-radius: 14px; overflow: hidden; box-shadow: 0 10px 25px rgba(0,0,0,0.06); border: 1px solid #e2e8f0; background: #fff; }
+        .service-card img { width: 100%; height: 220px; object-fit: cover; display: block; }
         .service-body { padding: 25px; }
         .service-body h3 { font-size: 1.3rem; margin-bottom: 10px; }
         .service-body p { color: var(--gray); font-size: 0.95rem; }
@@ -100,21 +99,21 @@
         </div>
         <div class="services-grid">
             <div class="service-card">
-                <img src="https://unsplash.com" alt="Roof Replacement">
+                <img src="https://pexels.com" alt="Full Roof Replacement">
                 <div class="service-body">
                     <h3>Full Roof Replacement</h3>
                     <p>Complete tear-off and installation finished in 1–2 days with magnetic nail sweep and spotless yard cleanup.</p>
                 </div>
             </div>
             <div class="service-card">
-                <img src="https://unsplash.com" alt="Storm Damage Repair">
+                <img src="https://pexels.com" alt="Storm Damage Repair">
                 <div class="service-body">
                     <h3>Storm & Hail Restoration</h3>
                     <p>Emergency tarping and direct insurance adjuster assistance to get your storm-damaged roof fully approved.</p>
                 </div>
             </div>
             <div class="service-card">
-                <img src="https://unsplash.com" alt="Gutters & Siding">
+                <img src="https://pexels.com" alt="Gutters & Siding">
                 <div class="service-body">
                     <h3>Seamless Gutters & Siding</h3>
                     <p>Custom-fit seamless aluminum gutters and gutter guards designed to protect your foundation from water.</p>
@@ -152,4 +151,3 @@
     </footer>
 </body>
 </html>
-

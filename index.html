@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -13,6 +14,8 @@
         .logo { font-size: 1.5rem; font-weight: 800; color: var(--accent); letter-spacing: -0.5px; }
         .btn { background: var(--accent); color: #0f172a; padding: 12px 24px; border-radius: 8px; text-decoration: none; font-weight: 700; display: inline-block; transition: 0.2s; }
         .btn:hover { opacity: 0.9; transform: translateY(-2px); }
+        .btn-outline { background: transparent; color: var(--accent); border: 2px solid var(--accent); padding: 10px 20px; border-radius: 8px; text-decoration: none; font-weight: 700; display: inline-block; transition: 0.2s; margin-top: 15px; }
+        .btn-outline:hover { background: var(--accent); color: #0f172a; }
         .hero { padding: 80px 0; text-align: center; }
         .hero h1 { font-size: 3rem; line-height: 1.2; margin-bottom: 20px; }
         .hero p { font-size: 1.2rem; color: var(--muted); max-width: 650px; margin: 0 auto 30px; }
@@ -20,6 +23,8 @@
         .card { background: var(--card); padding: 30px; border-radius: 12px; border: 1px solid #334155; }
         .card h3 { margin-bottom: 10px; color: var(--accent); }
         .card p { color: var(--muted); font-size: 0.95rem; }
+        .section-title { text-align: center; font-size: 2rem; margin-top: 60px; margin-bottom: 10px; }
+        .section-sub { text-align: center; color: var(--muted); margin-bottom: 30px; }
         .pricing { text-align: center; background: var(--card); padding: 50px 30px; border-radius: 16px; margin: 60px 0; border: 1px solid var(--accent); }
         .price { font-size: 3rem; font-weight: 800; margin: 15px 0; }
         footer { text-align: center; padding: 40px 0; color: var(--muted); font-size: 0.9rem; border-top: 1px solid #334155; }
@@ -51,6 +56,23 @@
             <div class="card">
                 <h3>🔒 Zero Hosting Fees</h3>
                 <p>We deploy on enterprise-grade global edge networks so your site loads instantly anywhere without expensive monthly bills.</p>
+            </div>
+        </section>
+
+        <section id="demos">
+            <h2 class="section-title">Live Concept Demos</h2>
+            <p class="section-sub">Click below to preview our lightning-fast, mobile-ready templates in action.</p>
+            <div class="grid">
+                <div class="card">
+                    <h3>🏠 Apex Roofing & Restoration</h3>
+                    <p>High-converting lead generation site built for roofing and storm repair contractors.</p>
+                    <a href="demo1.html" target="_blank" class="btn-outline">View Live Demo &rarr;</a>
+                </div>
+                <div class="card">
+                    <h3>🔧 ProFlow Plumbing & Drain</h3>
+                    <p>Emergency service landing page designed to turn urgent mobile searches into phone calls.</p>
+                    <a href="demo2.html" target="_blank" class="btn-outline">View Live Demo &rarr;</a>
+                </div>
             </div>
         </section>
 

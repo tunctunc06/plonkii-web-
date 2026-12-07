@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,81 +5,153 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Plonkii Studio | High-Converting Websites in 48 Hours</title>
     <style>
-        :root { --bg: #0f172a; --card: #1e293b; --text: #f8fafc; --muted: #94a3b8; --accent: #38bdf8; }
+        :root { --bg: #090d16; --card: #111827; --card-hover: #162033; --border: #1e293b; --text: #f8fafc; --muted: #94a3b8; --accent: #38bdf8; --accent-glow: rgba(56, 189, 248, 0.25); --success: #10b981; }
         * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
-        body { background-color: var(--bg); color: var(--text); line-height: 1.6; }
-        .container { max-width: 1000px; margin: 0 auto; padding: 0 20px; }
-        header { padding: 30px 0; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #334155; }
-        .logo { font-size: 1.5rem; font-weight: 800; color: var(--accent); letter-spacing: -0.5px; }
-        .btn { background: var(--accent); color: #0f172a; padding: 12px 24px; border-radius: 8px; text-decoration: none; font-weight: 700; display: inline-block; transition: 0.2s; }
-        .btn:hover { opacity: 0.9; transform: translateY(-2px); }
-        .btn-outline { background: transparent; color: var(--accent); border: 2px solid var(--accent); padding: 10px 20px; border-radius: 8px; text-decoration: none; font-weight: 700; display: inline-block; transition: 0.2s; margin-top: 15px; }
-        .btn-outline:hover { background: var(--accent); color: #0f172a; }
-        .hero { padding: 80px 0; text-align: center; }
-        .hero h1 { font-size: 3rem; line-height: 1.2; margin-bottom: 20px; }
-        .hero p { font-size: 1.2rem; color: var(--muted); max-width: 650px; margin: 0 auto 30px; }
-        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; margin: 50px 0; }
-        .card { background: var(--card); padding: 30px; border-radius: 12px; border: 1px solid #334155; }
-        .card h3 { margin-bottom: 10px; color: var(--accent); }
+        body { background-color: var(--bg); background-image: radial-gradient(circle at 80% 10%, rgba(56, 189, 248, 0.12), transparent 40%), radial-gradient(circle at 10% 40%, rgba(99, 102, 241, 0.08), transparent 40%); color: var(--text); line-height: 1.6; }
+        .container { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+        header { padding: 24px 0; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--border); }
+        .logo { font-size: 1.6rem; font-weight: 900; color: #fff; letter-spacing: -0.5px; display: flex; align-items: center; gap: 8px; }
+        .logo span { color: var(--accent); }
+        .status-pill { font-size: 0.75rem; background: rgba(16, 185, 129, 0.12); color: var(--success); border: 1px solid rgba(16, 185, 129, 0.3); padding: 4px 10px; border-radius: 20px; font-weight: 600; }
+        .btn { background: var(--accent); color: #090d16; padding: 12px 24px; border-radius: 8px; text-decoration: none; font-weight: 700; display: inline-block; transition: 0.25s; box-shadow: 0 0 20px var(--accent-glow); }
+        .btn:hover { transform: translateY(-2px); box-shadow: 0 0 30px rgba(56, 189, 248, 0.45); }
+        .btn-outline { background: transparent; color: var(--accent); border: 1.5px solid var(--accent); padding: 10px 20px; border-radius: 8px; text-decoration: none; font-weight: 700; display: inline-block; transition: 0.2s; margin-top: 16px; width: 100%; text-align: center; }
+        .btn-outline:hover { background: var(--accent); color: #090d16; }
+        .hero { padding: 80px 0; display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 48px; align-items: center; }
+        .hero-badge { display: inline-block; font-size: 0.85rem; color: var(--accent); background: rgba(56, 189, 248, 0.1); border: 1px solid rgba(56, 189, 248, 0.25); padding: 6px 14px; border-radius: 20px; margin-bottom: 20px; font-weight: 600; }
+        .hero h1 { font-size: 3.1rem; line-height: 1.15; margin-bottom: 20px; font-weight: 800; letter-spacing: -1px; }
+        .hero h1 span { background: linear-gradient(90deg, #38bdf8, #818cf8); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .hero p { font-size: 1.15rem; color: var(--muted); margin-bottom: 32px; }
+        .hero-metrics { display: flex; gap: 32px; margin-top: 36px; padding-top: 24px; border-top: 1px solid var(--border); }
+        .metric strong { display: block; font-size: 1.5rem; color: #fff; font-weight: 800; }
+        .metric span { font-size: 0.85rem; color: var(--muted); }
+        .mockup-wrapper { position: relative; }
+        .browser-mockup { background: #0f172a; border: 1px solid #334155; border-radius: 14px; overflow: hidden; box-shadow: 0 25px 60px rgba(0, 0, 0, 0.7), 0 0 40px rgba(56, 189, 248, 0.15); transform: perspective(1000px) rotateY(-4deg) rotateX(2deg); transition: transform 0.3s ease; }
+        .browser-mockup:hover { transform: perspective(1000px) rotateY(0deg) rotateX(0deg); }
+        .browser-bar { background: #1e293b; padding: 12px 16px; display: flex; align-items: center; gap: 8px; border-bottom: 1px solid #334155; }
+        .dot { width: 10px; height: 10px; border-radius: 50%; }
+        .dot.r { background: #ef4444; } .dot.y { background: #f59e0b; } .dot.g { background: #10b981; }
+        .url-bar { background: #0f172a; color: var(--muted); font-size: 0.75rem; padding: 4px 12px; border-radius: 6px; margin-left: 8px; flex: 1; }
+        .mockup-screen { position: relative; height: 320px; overflow: hidden; background: #fff; }
+        .mockup-screen iframe { width: 1280px; height: 820px; border: none; transform: scale(0.38); transform-origin: 0 0; pointer-events: none; }
+        .floating-tag { position: absolute; bottom: -16px; left: -16px; background: #111827; border: 1px solid var(--accent); padding: 12px 18px; border-radius: 10px; box-shadow: 0 10px 25px rgba(0,0,0,0.5); font-size: 0.85rem; font-weight: 700; display: flex; align-items: center; gap: 10px; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 24px; margin: 40px 0; }
+        .card { background: var(--card); padding: 30px; border-radius: 14px; border: 1px solid var(--border); transition: 0.25s; }
+        .card:hover { background: var(--card-hover); border-color: #334155; transform: translateY(-3px); }
+        .card h3 { margin-bottom: 10px; color: #fff; font-size: 1.2rem; }
         .card p { color: var(--muted); font-size: 0.95rem; }
-        .section-title { text-align: center; font-size: 2rem; margin-top: 60px; margin-bottom: 10px; }
-        .section-sub { text-align: center; color: var(--muted); margin-bottom: 30px; }
-        .pricing { text-align: center; background: var(--card); padding: 50px 30px; border-radius: 16px; margin: 60px 0; border: 1px solid var(--accent); }
-        .price { font-size: 3rem; font-weight: 800; margin: 15px 0; }
-        footer { text-align: center; padding: 40px 0; color: var(--muted); font-size: 0.9rem; border-top: 1px solid #334155; }
-        @media (max-width: 600px) { .hero h1 { font-size: 2.2rem; } }
+        .section-header { text-align: center; margin-top: 80px; margin-bottom: 40px; }
+        .section-header h2 { font-size: 2.3rem; font-weight: 800; margin-bottom: 10px; }
+        .section-header p { color: var(--muted); font-size: 1.05rem; }
+        .demo-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 32px; }
+        .demo-card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; overflow: hidden; transition: 0.25s; }
+        .demo-card:hover { border-color: var(--accent); transform: translateY(-4px); }
+        .demo-preview-box { position: relative; height: 230px; overflow: hidden; border-bottom: 1px solid var(--border); background: #0f172a; }
+        .demo-preview-box iframe { width: 1280px; height: 800px; border: none; transform: scale(0.41); transform-origin: 0 0; pointer-events: none; }
+        .demo-info { padding: 26px; }
+        .demo-tag { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.8px; color: var(--accent); font-weight: 700; margin-bottom: 6px; display: block; }
+        .demo-info h3 { font-size: 1.35rem; margin-bottom: 8px; }
+        .demo-info p { color: var(--muted); font-size: 0.92rem; }
+        .pricing { text-align: center; background: linear-gradient(145deg, #111827, #0f172a); padding: 60px 32px; border-radius: 20px; margin: 80px 0; border: 1px solid var(--accent); box-shadow: 0 0 50px rgba(56, 189, 248, 0.1); }
+        .price { font-size: 3.5rem; font-weight: 900; margin: 15px 0; color: #fff; }
+        .price span { font-size: 1.1rem; color: var(--muted); font-weight: 500; }
+        .checklist { display: flex; justify-content: center; gap: 24px; flex-wrap: wrap; margin: 24px 0 32px; color: #cbd5e1; font-size: 0.95rem; font-weight: 600; }
+        footer { text-align: center; padding: 40px 0; color: var(--muted); font-size: 0.9rem; border-top: 1px solid var(--border); }
+        @media (max-width: 900px) { .hero { grid-template-columns: 1fr; padding: 50px 0; } .hero h1 { font-size: 2.3rem; } .browser-mockup { transform: none; } .floating-tag { display: none; } }
     </style>
 </head>
 <body>
     <div class="container">
         <header>
-            <div class="logo">plonkii.</div>
+            <div class="logo">plonkii<span>.</span> <span class="status-pill">● Accepting Clients</span></div>
             <a href="#contact" class="btn">Get Your Site</a>
         </header>
 
         <section class="hero">
-            <h1>We Build Modern, Fast Websites for Local Businesses in 48 Hours.</h1>
-            <p>Stop losing customers to outdated, slow websites. We design, build, and launch your high-converting business site with zero monthly maintenance headaches.</p>
-            <a href="#contact" class="btn">Claim Your Year-End Slot ($450)</a>
+            <div>
+                <div class="hero-badge">⚡ 48-Hour Rapid Web Studio</div>
+                <h1>We Build High-Converting Websites for <span>Local Businesses.</span></h1>
+                <p>Stop losing high-value phone calls to outdated, slow websites. We design, build, and launch your modern business site with zero monthly hosting headaches.</p>
+                <a href="#contact" class="btn">Claim Your Slot ($450 Flat)</a>
+                <div class="hero-metrics">
+                    <div class="metric"><strong>48 Hrs</strong><span>Average Launch</span></div>
+                    <div class="metric"><strong>$0/mo</strong><span>Hosting Fees</span></div>
+                    <div class="metric"><strong>99/100</strong><span>Mobile Speed</span></div>
+                </div>
+            </div>
+
+            <div class="mockup-wrapper">
+                <div class="browser-mockup">
+                    <div class="browser-bar">
+                        <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+                        <div class="url-bar">🔒 https://yourbusiness.com</div>
+                    </div>
+                    <div class="mockup-screen">
+                        <iframe src="demo1.html" title="Live Studio Preview" loading="lazy"></iframe>
+                    </div>
+                </div>
+                <div class="floating-tag">🚀 Live Preview Ready Before You Pay</div>
+            </div>
         </section>
 
         <section class="grid">
             <div class="card">
                 <h3>⚡ 48-Hour Delivery</h3>
-                <p>No weeks of waiting. You see your live preview before you pay the full amount, and we launch within 2 days.</p>
+                <p>No weeks of waiting. You see a custom live preview of your business before paying the full amount, and we launch within 2 days.</p>
             </div>
             <div class="card">
-                <h3>📱 Mobile-First & SEO Ready</h3>
-                <p>Built with clean, ultra-fast code that ranks on Google and turns mobile visitors into phone calls.</p>
+                <h3>📱 Built for Mobile Calls</h3>
+                <p>Over 75% of local service searches happen on phones. Our click-to-call layouts turn urgent visitors into booked jobs.</p>
             </div>
             <div class="card">
-                <h3>🔒 Zero Hosting Fees</h3>
-                <p>We deploy on enterprise-grade global edge networks so your site loads instantly anywhere without expensive monthly bills.</p>
+                <h3>🔒 Zero Monthly Bills</h3>
+                <p>We deploy on enterprise-grade global networks so your site loads instantly anywhere with zero ongoing server maintenance fees.</p>
             </div>
         </section>
 
         <section id="demos">
-            <h2 class="section-title">Live Concept Demos</h2>
-            <p class="section-sub">Click below to preview our lightning-fast, mobile-ready templates in action.</p>
-            <div class="grid">
-                <div class="card">
-                    <h3>🏠 Apex Roofing & Restoration</h3>
-                    <p>High-converting lead generation site built for roofing and storm repair contractors.</p>
-                    <a href="demo1.html" target="_blank" class="btn-outline">View Live Demo &rarr;</a>
+            <div class="section-header">
+                <h2>Live Concept Demos</h2>
+                <p>Explore our high-speed, mobile-first templates built specifically for local service providers.</p>
+            </div>
+            <div class="demo-grid">
+                <div class="demo-card">
+                    <div class="demo-preview-box">
+                        <iframe src="demo1.html" title="Apex Roofing Demo" loading="lazy"></iframe>
+                    </div>
+                    <div class="demo-info">
+                        <span class="demo-tag">Roofing & Exteriors</span>
+                        <h3>Apex Roofing & Restoration</h3>
+                        <p>High-converting lead capture layout featuring instant quote forms and 5-star social proof.</p>
+                        <a href="demo1.html" target="_blank" class="btn-outline">Open Full Live Demo &rarr;</a>
+                    </div>
                 </div>
-                <div class="card">
-                    <h3>🔧 ProFlow Plumbing & Drain</h3>
-                    <p>Emergency service landing page designed to turn urgent mobile searches into phone calls.</p>
-                    <a href="demo2.html" target="_blank" class="btn-outline">View Live Demo &rarr;</a>
+
+                <div class="demo-card">
+                    <div class="demo-preview-box">
+                        <iframe src="demo2.html" title="ProFlow Plumbing Demo" loading="lazy"></iframe>
+                    </div>
+                    <div class="demo-info">
+                        <span class="demo-tag">Plumbing & HVAC</span>
+                        <h3>ProFlow Plumbing & Drain</h3>
+                        <p>Emergency-focused landing page built to convert urgent mobile searches into immediate phone calls.</p>
+                        <a href="demo2.html" target="_blank" class="btn-outline">Open Full Live Demo &rarr;</a>
+                    </div>
                 </div>
             </div>
         </section>
 
         <section id="contact" class="pricing">
             <h2>Complete Business Website Package</h2>
-            <div class="price">$450 <span style="font-size: 1rem; color: var(--muted); font-weight: normal;">one-time</span></div>
-            <p style="color: var(--muted); max-width: 500px; margin: 0 auto 25px;">Includes custom design, mobile optimization, contact form integration, and domain connection. 50% upfront, 50% upon launch.</p>
-            <a href="mailto:tunc@plonkii.com" class="btn">Email Us to Start Today</a>
+            <div class="price">$450 <span>one-time</span></div>
+            <p style="color: var(--muted); max-width: 540px; margin: 0 auto;">Everything you need to look like the #1 trusted company in your city. 50% upfront ($225), 50% upon launch.</p>
+            <div class="checklist">
+                <span>✓ Custom Brand Design</span>
+                <span>✓ Mobile & SEO Ready</span>
+                <span>✓ Contact Form Setup</span>
+                <span>✓ Domain Connection</span>
+            </div>
+            <a href="mailto:hello@https://plonkii.com" class="btn">Email Us to Get Started</a>
         </section>
 
         <footer>
@@ -89,3 +160,4 @@
     </div>
 </body>
 </html>
+

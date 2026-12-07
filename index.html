@@ -1,200 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Plonkii Studio | High-Converting Websites in 48 Hours</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+html{scroll-behavior:smooth}
+body{background:#070b14;color:#f8fafc;line-height:1.6;overflow-x:hidden}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+header{padding:18px 0;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #1e293b}
+.logo{font-size:1.6rem;font-weight:900;color:#fff;text-decoration:none;letter-spacing:-0.5px}
+.logo span{color:#38bdf8}
+.nav-btn{background:#38bdf8;color:#070b14;padding:10px 18px;border-radius:8px;text-decoration:none;font-weight:700;font-size:.9rem}
+.hero{padding:56px 0 40px;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.pill{display:inline-block;font-size:.82rem;color:#38bdf8;background:rgba(56,189,248,.12);border:1px solid rgba(56,189,248,.3);padding:5px 14px;border-radius:20px;margin-bottom:16px;font-weight:600}
+h1{font-size:2.8rem;line-height:1.15;margin-bottom:16px;font-weight:800}
+h1 span{color:#38bdf8}
+.sub{font-size:1.08rem;color:#94a3b8;margin-bottom:26px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn1{background:#0284c7;color:#fff;padding:14px 26px;border-radius:10px;text-decoration:none;font-weight:700;text-align:center}
+.btn2{background:#111827;color:#fff;border:1px solid #334155;padding:14px 24px;border-radius:10px;text-decoration:none;font-weight:600;text-align:center}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:30px;padding-top:22px;border-top:1px solid #1e293b}
+.stats strong{display:block;font-size:1.35rem;color:#fff}
+.stats span{font-size:.8rem;color:#94a3b8}
+.box{background:#111827;border:1px solid #334155;border-radius:16px;overflow:hidden;box-shadow:0 20px 45px rgba(0,0,0,.6)}
+.bar{background:#1e293b;padding:10px 14px;display:flex;align-items:center;gap:6px}
+.dot{width:10px;height:10px;border-radius:50%;background:#ef4444}
+.dot:nth-child(2){background:#f59e0b}.dot:nth-child(3){background:#10b981}
+.url{background:#0f172a;color:#94a3b8;font-size:.75rem;padding:4px 10px;border-radius:5px;margin-left:6px;flex:1}
+.hero-img{height:250px;background:linear-gradient(to top,#070b14,rgba(7,11,20,.2)),url('cati-tamiri-oluk-tamiri03.jpg') center/cover;display:flex;flex-direction:column;justify-content:flex-end;padding:22px}
+.tag{align-self:flex-start;background:#ea580c;color:#fff;font-size:.7rem;font-weight:800;padding:4px 9px;border-radius:5px;margin-bottom:8px}
+.hero-img h3{font-size:1.3rem;margin-bottom:4px}
+.hero-img p{font-size:.86rem;color:#cbd5e1}
+.box-foot{padding:12px 18px;background:#0f172a;display:flex;justify-content:space-between;font-size:.8rem;color:#38bdf8;font-weight:600}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:20px;margin:32px 0}
+.card{background:#111827;border:1px solid #1e293b;border-radius:14px;padding:24px}
+.card h3{font-size:1.15rem;margin-bottom:8px}
+.card p{font-size:.92rem;color:#94a3b8}
+.head{text-align:center;margin:64px 0 32px}
+.head h2{font-size:2.1rem;margin-bottom:8px}
+.head p{color:#94a3b8}
+.demos{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
+.dcard{background:#111827;border:1px solid #1e293b;border-radius:16px;overflow:hidden}
+.dcard img{width:100%;height:200px;object-fit:cover;display:block}
+.dbody{padding:22px}
+.dcat{font-size:.75rem;color:#38bdf8;font-weight:700;text-transform:uppercase}
+.dbody h3{font-size:1.25rem;margin:6px 0}
+.dbody p{font-size:.9rem;color:#94a3b8;margin-bottom:18px}
+.dbtn{display:block;text-align:center;padding:12px;border-radius:8px;border:1.5px solid #38bdf8;color:#38bdf8;text-decoration:none;font-weight:700}
+.price-box{background:#111827;border:1px solid #38bdf8;border-radius:20px;padding:48px 20px;text-align:center;margin:64px 0}
+.price{font-size:3.2rem;font-weight:900;margin:10px 0}
+.price span{font-size:1rem;color:#94a3b8;font-weight:500}
+.perks{display:flex;justify-content:center;flex-wrap:wrap;gap:14px 24px;margin:20px 0 28px;font-size:.92rem;font-weight:600;color:#e2e8f0}
+footer{text-align:center;padding:30px 0;border-top:1px solid #1e293b;color:#94a3b8;font-size:.85rem}
+@media(max-width:850px){.hero{grid-template-columns:1fr;padding:36px 0}h1{font-size:2.1rem}.btns a{width:100%}}
+</style>
+</head>
 <body>
-    <div class="container">
-        <header>
-            <div class="logo">plonkii<span>.</span> <span class="status-pill">● Accepting Clients</span></div>
-            <a href="#contact" class="btn">Get Your Site</a>
-        </header>
-
-        <section class="hero">
-            <div>
-                <div class="hero-badge">⚡ 48-Hour Rapid Web Studio</div>
-                <h1>We Build High-Converting Websites for <span>Local Businesses.</span></h1>
-                <p>Stop losing high-value phone calls to outdated, slow websites. We design, build, and launch your modern business site with zero monthly hosting headaches.</p>
-                <a href="#contact" class="btn">Claim Your Slot ($450 Flat)</a>
-                <div class="hero-metrics">
-                    <div class="metric"><strong>48 Hrs</strong><span>Average Launch</span></div>
-                    <div class="metric"><strong>$0/mo</strong><span>Hosting Fees</span></div>
-                    <div class="metric"><strong>99/100</strong><span>Mobile Speed</span></div>
-                </div>
-            </div>
-
-            <div class="mockup-wrapper">
-                <div class="browser-mockup">
-                    <div class="browser-bar">
-                        <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
-                        <div class="url-bar">🔒 https://yourbusiness.com</div>
-                    </div>
-                    <div class="mockup-screen">
-                        <iframe src="demo1.html" title="Live Studio Preview" loading="lazy"></iframe>
-                    </div>
-                </div>
-                <div class="floating-tag">🚀 Live Preview Ready Before You Pay</div>
-            </div>
-        </section>
-
-        <section class="grid">
-            <div class="card">
-                <h3>⚡ 48-Hour Delivery</h3>
-                <p>No weeks of waiting. You see a custom live preview of your business before paying the full amount, and we launch within 2 days.</p>
-            </div>
-            <div class="card">
-                <h3>📱 Built for Mobile Calls</h3>
-                <p>Over 75% of local service searches happen on phones. Our click-to-call layouts turn urgent visitors into booked jobs.</p>
-            </div>
-            <div class="card">
-                <h3>🔒 Zero Monthly Bills</h3>
-                <p>We deploy on enterprise-grade global networks so your site loads instantly anywhere with zero ongoing server maintenance fees.</p>
-            </div>
-        </section>
-
-        <section id="demos">
-            <div class="section-header">
-                <h2>Live Concept Demos</h2>
-                <p>Explore our high-speed, mobile-first templates built specifically for local service providers.</p>
-            </div>
-            <div class="demo-grid">
-                <div class="demo-card">
-                    <div class="demo-preview-box">
-                        <iframe src="demo1.html" title="Apex Roofing Demo" loading="lazy"></iframe>
-                    </div>
-                    <div class="demo-info">
-                        <span class="demo-tag">Roofing & Exteriors</span>
-                        <h3>Apex Roofing & Restoration</h3>
-                        <p>High-converting lead capture layout featuring instant quote forms and 5-star social proof.</p>
-                        <a href="demo1.html" target="_blank" class="btn-outline">Open Full Live Demo &rarr;</a>
-                    </div>
-                </div>
-
-                <div class="demo-card">
-                    <div class="demo-preview-box">
-                        <iframe src="demo2.html" title="ProFlow Plumbing Demo" loading="lazy"></iframe>
-                    </div>
-                    <div class="demo-info">
-                        <span class="demo-tag">Plumbing & HVAC</span>
-                        <h3>ProFlow Plumbing & Drain</h3>
-                        <p>Emergency-focused landing page built to convert urgent mobile searches into immediate phone calls.</p>
-                        <a href="demo2.html" target="_blank" class="btn-outline">Open Full Live Demo &rarr;</a>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="contact" class="pricing">
-            <h2>Complete Business Website Package</h2>
-            <div class="price">$450 <span>one-time</span></div>
-            <p style="color: var(--muted); max-width: 540px; margin: 0 auto;">Everything you need to look like the #1 trusted company in your city. 50% upfront ($225), 50% upon launch.</p>
-            <div class="checklist">
-                <span>✓ Custom Brand Design</span>
-                <span>✓ Mobile & SEO Ready</span>
-                <span>✓ Contact Form Setup</span>
-                <span>✓ Domain Connection</span>
-            </div>
-            <a href="mailto:hello@https://plonkii.com" class="btn">Email Us to Get Started</a>
-        </section>
-
-        <footer>
-            &copy; 2026 Plonkii Studio. All rights reserved.
-        </footer>
-    </div>
-</body>
-</html>
-<body>
-    <div class="container">
-        <header>
-            <div class="logo">plonkii<span>.</span> <span class="status-pill">● Accepting Clients</span></div>
-            <a href="#contact" class="btn">Get Your Site</a>
-        </header>
-
-        <section class="hero">
-            <div>
-                <div class="hero-badge">⚡ 48-Hour Rapid Web Studio</div>
-                <h1>We Build High-Converting Websites for <span>Local Businesses.</span></h1>
-                <p>Stop losing high-value phone calls to outdated, slow websites. We design, build, and launch your modern business site with zero monthly hosting headaches.</p>
-                <a href="#contact" class="btn">Claim Your Slot ($450 Flat)</a>
-                <div class="hero-metrics">
-                    <div class="metric"><strong>48 Hrs</strong><span>Average Launch</span></div>
-                    <div class="metric"><strong>$0/mo</strong><span>Hosting Fees</span></div>
-                    <div class="metric"><strong>99/100</strong><span>Mobile Speed</span></div>
-                </div>
-            </div>
-
-            <div class="mockup-wrapper">
-                <div class="browser-mockup">
-                    <div class="browser-bar">
-                        <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
-                        <div class="url-bar">🔒 https://yourbusiness.com</div>
-                    </div>
-                    <div class="mockup-screen">
-                        <iframe src="demo1.html" title="Live Studio Preview" loading="lazy"></iframe>
-                    </div>
-                </div>
-                <div class="floating-tag">🚀 Live Preview Ready Before You Pay</div>
-            </div>
-        </section>
-
-        <section class="grid">
-            <div class="card">
-                <h3>⚡ 48-Hour Delivery</h3>
-                <p>No weeks of waiting. You see a custom live preview of your business before paying the full amount, and we launch within 2 days.</p>
-            </div>
-            <div class="card">
-                <h3>📱 Built for Mobile Calls</h3>
-                <p>Over 75% of local service searches happen on phones. Our click-to-call layouts turn urgent visitors into booked jobs.</p>
-            </div>
-            <div class="card">
-                <h3>🔒 Zero Monthly Bills</h3>
-                <p>We deploy on enterprise-grade global networks so your site loads instantly anywhere with zero ongoing server maintenance fees.</p>
-            </div>
-        </section>
-
-        <section id="demos">
-            <div class="section-header">
-                <h2>Live Concept Demos</h2>
-                <p>Explore our high-speed, mobile-first templates built specifically for local service providers.</p>
-            </div>
-            <div class="demo-grid">
-                <div class="demo-card">
-                    <div class="demo-preview-box">
-                        <iframe src="demo1.html" title="Apex Roofing Demo" loading="lazy"></iframe>
-                    </div>
-                    <div class="demo-info">
-                        <span class="demo-tag">Roofing & Exteriors</span>
-                        <h3>Apex Roofing & Restoration</h3>
-                        <p>High-converting lead capture layout featuring instant quote forms and 5-star social proof.</p>
-                        <a href="demo1.html" target="_blank" class="btn-outline">Open Full Live Demo &rarr;</a>
-                    </div>
-                </div>
-
-                <div class="demo-card">
-                    <div class="demo-preview-box">
-                        <iframe src="demo2.html" title="ProFlow Plumbing Demo" loading="lazy"></iframe>
-                    </div>
-                    <div class="demo-info">
-                        <span class="demo-tag">Plumbing & HVAC</span>
-                        <h3>ProFlow Plumbing & Drain</h3>
-                        <p>Emergency-focused landing page built to convert urgent mobile searches into immediate phone calls.</p>
-                        <a href="demo2.html" target="_blank" class="btn-outline">Open Full Live Demo &rarr;</a>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="contact" class="pricing">
-            <h2>Complete Business Website Package</h2>
-            <div class="price">$450 <span>one-time</span></div>
-            <p style="color: var(--muted); max-width: 540px; margin: 0 auto;">Everything you need to look like the #1 trusted company in your city. 50% upfront ($225), 50% upon launch.</p>
-            <div class="checklist">
-                <span>✓ Custom Brand Design</span>
-                <span>✓ Mobile & SEO Ready</span>
-                <span>✓ Contact Form Setup</span>
-                <span>✓ Domain Connection</span>
-            </div>
-            <a href="tunc@plonkii.com" class="btn">Email Us to Get Started</a>
-        </section>
-
-        <footer>
-            &copy; 2026 Plonkii Studio. All rights reserved.
-        </footer>
-    </div>
+<div class="wrap">
+<header><a href="#" class="logo">plonkii<span>.</span></a><a href="#contact" class="nav-btn">Get Started</a></header>
+<section class="hero">
+<div>
+<div class="pill">⚡ 48-Hour Rapid Web Studio</div>
+<h1>We Build High-Converting Websites for <span>Local Businesses.</span></h1>
+<p class="sub">Stop losing high-value phone calls to outdated websites. We design, build, and launch your modern business site with zero monthly hosting fees.</p>
+<div class="btns"><a href="#contact" class="btn1">Claim Your Slot ($450 Flat)</a><a href="#demos" class="btn2">View Live Demos</a></div>
+<div class="stats"><div><strong>48 Hrs</strong><span>Fast Delivery</span></div><div><strong>$0/mo</strong><span>Hosting Cost</span></div><div><strong>99/100</strong><span>Mobile Speed</span></div></div>
+</div>
+<div class="box">
+<div class="bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><div class="url">🔒 https://yourbusiness.com</div></div>
+<div class="hero-img"><span class="tag">LIVE CLIENT CONCEPT</span><h3>Built to Turn Visitors Into Calls</h3><p>Mobile-first design, instant quote forms, and 5-star trust badges.</p></div>
+<div class="box-foot"><span>✓ Preview Before You Pay</span><span>100% Ownership</span></div>
+</div>
+</section>
+<section class="grid3">
+<div class="card"><h3>⚡ 48-Hour Delivery</h3><p>You see a custom live preview of your actual business before paying the full amount, and we launch in 2 days.</p></div>
+<div class="card"><h3>📱 Built for Mobile Calls</h3><p>Over 75% of local searches happen on phones. Our click-to-call layouts turn urgent visitors into booked jobs.</p></div>
+<div class="card"><h3>🔒 Zero Monthly Bills</h3><p>We deploy on global cloud networks so your site loads instantly anywhere with zero server maintenance fees.</p></div>
+</section>
+<section id="demos">
+<div class="head"><h2>Live Concept Demos</h2><p>Tap below to test our fast, mobile-first websites built for local service businesses.</p></div>
+<div class="demos">
+<div class="dcard"><img src="cati-tamiri-oluk-tamiri03.jpg" alt="Roofing Demo"><div class="dbody"><span class="dcat">Roofing & Exteriors</span><h3>Apex Roofing & Restoration</h3><p>High-converting lead capture layout featuring instant quote forms and 5-star reviews.</p><a href="demo1.html" target="_blank" class="dbtn">Open Full Live Demo &rarr;</a></div></div>
+<div class="dcard"><img src="H8889359743114682b74dced2d3c04f10j.png" alt="Plumbing Demo"><div class="dbody"><span class="dcat">Plumbing & HVAC</span><h3>ProFlow Plumbing & Drain</h3><p>Emergency-focused landing page built to convert urgent mobile searches into phone calls.</p><a href="demo2.html" target="_blank" class="dbtn">Open Full Live Demo &rarr;</a></div></div>
+</div>
+</section>
+<section id="contact" class="price-box">
+<h2>Complete Business Website Package</h2>
+<div class="price">$450 <span>one-time</span></div>
+<p style="color:#94a3b8;max-width:500px;margin:0 auto">Everything you need to look like the #1 trusted company in your city. 50% upfront ($225), 50% upon launch.</p>
+<div class="perks"><span>✓ Custom Design</span><span>✓ Mobile & SEO Ready</span><span>✓ Contact Form</span><span>✓ Domain Setup</span></div>
+<a href="mailto:tunc@plonkii.com" class="btn1">Email Us to Get Started</a>
+</section>
+<footer>&copy; 2026 Plonkii Studio. All rights reserved.</footer>
+</div>
 </body>
 </html>
